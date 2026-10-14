@@ -1,4 +1,4 @@
-# Sistema de Gestión de entrenamientos - Gimnasio
+## Sistema de Gestión de entrenamientos - Gimnasio
 
 Este proyecto implementa un sistema modular para gestionar usuarios, entrenadores, 
 está desarrollado en c#, usando principios SOLID
