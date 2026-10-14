@@ -11,4 +11,4 @@ está desarrollado en c#, usando principios SOLID
 
 3.[Modelado UML](https://github.com/Rocha-Castaneda-Gerardo/G-mez_Quintero_Rocha_TP_P2/wiki/3_Modelado-UML)
 
-4.[Diseño de subsistemas]()
+4.[Diseño de subsistemas](https://github.com/Rocha-Castaneda-Gerardo/G-mez_Quintero_Rocha_TP_P2/wiki/4_Dise%C3%B1o-de-subsistemas)
