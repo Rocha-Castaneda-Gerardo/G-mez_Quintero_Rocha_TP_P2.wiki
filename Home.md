@@ -9,6 +9,6 @@ está desarrollado en c#, usando principios SOLID
 
 2.[Requerimientos](https://github.com/Rocha-Castaneda-Gerardo/G-mez_Quintero_Rocha_TP_P2/wiki/2_Requerimientos)
 
-3.[Modelado UML]()
+3.[Modelado UML](https://github.com/Rocha-Castaneda-Gerardo/G-mez_Quintero_Rocha_TP_P2/wiki/3_Modelado-UML)
 
 4.[Diseño de subsistemas]()
