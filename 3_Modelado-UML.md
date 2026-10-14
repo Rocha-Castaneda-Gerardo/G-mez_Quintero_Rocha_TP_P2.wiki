@@ -6,7 +6,6 @@
 
 ##Justificación
 Cada diagrama representa una vista diferente del sistema:
-
--Casos de uso = Requisitos funcionales
+- Casos de uso = Requisitos funcionales
 - Clases = Estructura del software
 - Secuencia = Dinámica entre objetos(Escenario)
